@@ -15,7 +15,7 @@ Bu proje, modern web teknolojileri kullanılarak geliştirilmiş bir sohbet aray
 
 1. Bu depoyu klonlayın:
    ```bash
-   git clone [repo-url]
+   git clone [https://github.com/TgrknT/AI-Assistant.git]
    cd emregpt
    ```
 
@@ -24,12 +24,17 @@ Bu proje, modern web teknolojileri kullanılarak geliştirilmiş bir sohbet aray
    npm install
    ```
 
-3. Uygulamayı başlatın:
+3. API dosyasını oluşturun:
+   .env dosyası oluşturun ve içerisine 
+   API_KEY= YOUR_API_KEY
+   değerini girin
+
+4. Uygulamayı başlatın:
    ```bash
    npm start
    ```
 
-4. Tarayıcınızda `http://localhost:3000` adresini açın.
+5. Tarayıcınızda `http://localhost:3000` adresini açın.
 
 ## Kullanım
 
@@ -53,6 +58,9 @@ Bu proje, modern web teknolojileri kullanılarak geliştirilmiş bir sohbet aray
 - Microsoft Edge (son 2 sürüm)
 - iOS Safari (son 2 sürüm)
 - Android Chrome (son 2 sürüm)
+
+## Proje İnceleme
+- https://grknn.com/emregpt
 
 ## Katkıda Bulunma
 
